@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="cb7f90d5-2bf0-4dfd-b5a9-eb76c36b91dd" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="3ECk7DORZjkh4YgPfdBRSZeCP8R" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;TestNG.C:/Users/2495302/IdeaProjects/MiniProject_EcommerceSearch_2495302/testng.xml.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.FlipkartAutomation.executor&quot;: &quot;Run&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="TestNG.C:/Users/2495302/IdeaProjects/MiniProject_EcommerceSearch_2495302/testng.xml">
+    <configuration name="C:/Users/2495302/IdeaProjects/MiniProject_EcommerceSearch_2495302/testng.xml" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="MiniProject_EcommerceSearch_2495302" />
+      <option name="SUITE_NAME" value="$PROJECT_DIR$/testng.xml" />
+      <option name="TEST_OBJECT" value="SUITE" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FlipkartAutomation" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="MiniProject_EcommerceSearch_2495302" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.selenium.miniproject.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.selenium.miniproject" />
+      <option name="MAIN_CLASS_NAME" value="com.selenium.miniproject.FlipkartAutomation" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="TestNG.C:/Users/2495302/IdeaProjects/MiniProject_EcommerceSearch_2495302/testng.xml" />
+        <item itemvalue="TestNG.FlipkartAutomation" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="cb7f90d5-2bf0-4dfd-b5a9-eb76c36b91dd" name="Changes" comment="" />
+      <created>1779689769449</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779689769449</updated>
+    </task>
+    <servers />
+  </component>
+</project>
